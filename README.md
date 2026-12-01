@@ -18,6 +18,12 @@ Numbers are copied from each notebook's saved output (`model.evaluate` on the he
 | [Skin-cancer detection (3D-TBP)](medical-imaging/skin-cancer-isic2024-3d-tbp.ipynb) | ISIC 2024 Challenge: 3D total-body-photo lesion crops + metadata | CNN, custom training loop | Accuracy **0.936**, precision 0.926, recall 0.947, F1 0.936, AUC 0.936 |
 | [COVID-19 chest X-ray](medical-imaging/covid19-chest-xray-cnn.ipynb) | Kaggle Covid19 image dataset (COVID / viral pneumonia / normal) | CNN | Test accuracy **0.894** |
 
+<p align="center">
+  <img src="assets/covid19_samples.png" width="48%" alt="COVID-19 X-ray samples"/>
+  <img src="assets/covid19_prediction_example.png" width="25%" alt="Prediction example"/>
+  <img src="assets/covid19_accuracy.png" width="25%" alt="COVID-19 accuracy curve"/>
+</p>
+
 ### 🌱 Agriculture
 
 | Notebook | Dataset | Model | Reported result |
@@ -25,6 +31,14 @@ Numbers are copied from each notebook's saved output (`model.evaluate` on the he
 | [Guava disease](agriculture/guava-disease-cnn.ipynb) | Kaggle Guava Disease Dataset | CNN | Test accuracy **0.924** |
 | [Vegetable classification](agriculture/vegetable-classification-cnn.ipynb) | Kaggle Vegetable Image Dataset (15 classes) | CNN | Test accuracy **0.928** |
 | [Rice variety](agriculture/rice-variety-cnn.ipynb) | Kaggle Rice Image Dataset (5 varieties) | CNN | Validation accuracy **0.969** |
+
+<p align="center">
+  <img src="assets/guava_samples.png" width="38%" alt="Guava disease samples"/>
+  <img src="assets/guava_accuracy.png" width="30%" alt="Guava accuracy"/>
+  <img src="assets/vegetable_accuracy.png" width="30%" alt="Vegetable accuracy"/>
+</p>
+<p align="center"><img src="assets/rice_samples.png" width="90%" alt="Rice varieties"/></p>
+<p align="center"><sub>All figures are exported from the saved notebook outputs.</sub></p>
 
 ### 📐 Benchmarks & fundamentals
 
